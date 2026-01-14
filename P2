@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta a charset="ulf-8"
+    <meta name="viewport" content="Widtha-device-width">
+    <title>replit</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <h2>order list</h2>
+    <ul>
+        <li>home</li>
+        <li>about us</li>
+        <li>contact us</li>
+    </ul>
+    <ol>
+        <li>home</li>
+        <li>about us </li>
+        <li>contact us</li>
+    <ol>
+    <dl>
+        <dt>home</dt>
+        <dt>about us </dt>
+        <dt>contact us</dt>
+    </dl>
+</body>
+
+</html>
